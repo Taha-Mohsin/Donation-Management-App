@@ -1,0 +1,2 @@
+sap.ui.define(["sap/fe/test/JourneyRunner","donationmanagement/test/integration/pages/DonationsList","donationmanagement/test/integration/pages/DonationsObjectPage"],function(n,t,e){"use strict";var a=new n({launchUrl:sap.ui.require.toUrl("donationmanagement")+"/test/flpSandbox.html#donationmanagement-tile",pages:{onTheDonationsList:t,onTheDonationsObjectPage:e},async:true});return a});
+//# sourceMappingURL=JourneyRunner.js.map

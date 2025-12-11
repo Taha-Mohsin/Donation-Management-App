@@ -1,0 +1,81 @@
+ID;donationID;city;amount;currencyCode;donationDate;cause;campaign;donor_ID
+a8e8b245-dcb1-454f-bfcf-f1cd61d51ca2;d1;New York;500.00;USD;2025-12-10;Education;Back to School;d9536982-aa14-45bc-991c-0ca85e924d06
+081b666d-03dd-430f-a3ee-1fea4f1ca6bf;d2;Los Angeles;300.00;USD;2025-12-10;Health;Wellness Campaign;43367354-f03b-4940-b1ae-1fd8e13babf9
+8a8cc284-fa33-4102-9000-6f6c5e3d7a3b;d3;Chicago;150.00;USD;2025-12-10;Environment;Green Earth;e64999d1-b453-42bd-a406-2fb48d84ff4e
+1cb21aa5-72a2-46bf-a36d-35b336dcb2b3;d4;Houston;200.00;USD;2025-12-10;Animal Welfare;Save the Animals;0afa2b1e-6843-4a26-bb35-aee8a77970c4
+f74b61a1-6a60-4a5f-9f6c-ea1872661d86;d5;Phoenix;250.00;USD;2025-12-10;Arts & Culture;Art for All;05937e6c-6f3f-4b25-b811-519e6643f638
+56042721-5672-41d8-b189-01debce7f98a;d6;Philadelphia;400.00;USD;2025-12-10;Disaster Relief;Emergency Aid;0dca1781-8eb0-46a3-a258-d5cdcbdb8ebe
+9423dfc7-61df-46eb-9589-1aa2a14fb8e4;d7;San Antonio;350.00;USD;2025-12-10;Community Development;Build Together;78b14807-cc25-4236-af97-6adf392f61dc
+42d05f49-33e8-4796-be39-94c794ad8cc3;d8;San Diego;450.00;USD;2025-12-10;Education;Scholarship Fund;3f6c7820-4382-412b-8bf2-80581e1b8feb
+e4183c6b-7445-4f75-abbb-235a7eff3bbd;d9;Dallas;600.00;USD;2025-12-10;Health;Medical Supplies;6d846f6e-30b9-4c1f-bda1-eb466c581887
+897e5be9-0cb0-401b-8c1d-1e84a2d9eaf9;d10;San Jose;700.00;USD;2025-12-10;Environment;Clean Air Initiative;99ad4235-fed2-4c35-86e0-0daadd9a8373
+b1e2d5f7-4c8b-4e2b-9f8c-1f2a2e3d4f5a;d11;Miami;800.00;USD;2025-12-11;Education;Tech for Kids;d9536982-aa14-45bc-991c-0ca85e924d06
+c2f3e6a8-5d9c-4f3c-8b9d-2f3b3e4d5f6b;d12;Seattle;900.00;USD;2025-12-11;Health;Fitness First;43367354-f03b-4940-b1ae-1fd8e13babf9
+d3f4e7b9-6e0d-5f4d-9c0e-3f4c4e5d6f7c;d13;Boston;1000.00;USD;2025-12-11;Environment;Eco Warriors;e64999d1-b453-42bd-a406-2fb48d84ff4e
+e4f5e8c0-7f1e-6f5e-0d1f-4f5d5e6f7g8d;d14;Atlanta;1100.00;USD;2025-12-11;Animal Welfare;Wildlife Rescue;0afa2b1e-6843-4a26-bb35-aee8a77970c4
+f5g6e9d1-8g2f-7g6f-1e2g-5g6e7f8g9h0e;d15;Denver;1200.00;USD;2025-12-11;Arts & Culture;Creative Minds;05937e6c-6f3f-4b25-b811-519e6643f638
+g6h7f0e2-9h3g-8h7g-2f3h-6h7f8g9h0i1f;d16;Washington D.C.;1300.00;USD;2025-12-11;Disaster Relief;Rapid Response;0dca1781-8eb0-46a3-a258-d5cdcbdb8ebe
+h7i8g1f3-0i4h-9i8h-3g4i-7i8g9h0i1j2g;d17;Las Vegas;1400.00;USD;2025-12-11;Community Development;Unity Project;78b14807-cc25-4236-af97-6adf392f61dc
+i8j9h2g4-1j5i-0j9i-4h5j-8j9h0i1j2k3h;d18;Portland;1500.00;USD;2025-12-11;Education;Learning Hub;3f6c7820-4382-412b-8bf2-80581e1b8feb
+j9k0i3h5-2k6j-1k0j-5i6k-9k0i1j2k3l4i;d19;Salt Lake City;1600.00;USD;2025-12-11;Health;Healthy Living;6d846f6e-30b9-4c1f-bda1-eb466c581887
+k0l1j4i6-3l7k-2l1k-6j7l-0l1j2k3l4m5j;d20;Charlotte;1700.00;USD;2025-12-11;Environment;Green Future;99ad4235-fed2-4c35-86e0-0daadd9a8373
+l1m2k5j7-4m8l-3m2l-7k8m-1m2k3l4m5n6k;d21;Orlando;1800.00;USD;2025-12-12;Education;Books for All;d9536982-aa14-45bc-991c-0ca85e924d06
+m2n3l6k8-5n9m-4n3m-8l9n-2n3l4m5n6o7l;d22;San Francisco;1900.00;USD;2025-12-12;Health;Wellness Drive;43367354-f03b-4940-b1ae-1fd8e13babf9
+n3o4m7l9-6o0n-5o4n-9m0o-3o4m5n6o7p8m;d23;Detroit;2000.00;USD;2025-12-12;Environment;Clean City Initiative;e64999d1-b453-42bd-a406-2fb48d84ff4e
+o4p5n8m0-7p1o-6p5o-0n1p-4p5n6o7p8q9n;d24;Baltimore;2100.00;USD;2025-12-12;Animal Welfare;Pet Rescue;0afa2b1e-6843-4a26-bb35-aee8a77970c4
+p5q6o9n1-8q2p-7q6p-1o2q-5q6o7p8q9r0o;d25;Cleveland;2200.00;USD;2025-12-12;Arts & Culture;Artistic Expression;05937e6c-6f3f-4b25-b811-519e6643f638
+q6r7p0o2-9r3q-8r7q-2p3r-6r7p8q9r0s1p;d26;Indianapolis;2300.00;USD;2025-12-12;Disaster Relief;Help Now;0dca1781-8eb0-46a3-a258-d5cdcbdb8ebe
+r7s8q1p3-0s4r-9s8r-3q4s-7s8q9r0s1t2q;d27;Columbus;2400.00;USD;2025-12-12;Community Development;Together We Can;78b14807-cc25-4236-af97-6adf392f61dc
+s8t9r2q4-1t5s-0t9s-4r5t-8t9r0s1t2u3r;d28;Kansas City;2500.00;USD;2025-12-12;Education;Future Leaders;3f6c7820-4382-412b-8bf2-80581e1b8feb
+t9u0s3r5-2u6t-1u0t-5s6u-9u0s1t2u3v4s;d29;Milwaukee;2600.00;USD;2025-12-12;Health;Healthy Hearts;6d846f6e-30b9-4c1f-bda1-eb466c581887
+u0v1t4s6-3v7u-2v1u-6t7v-0v1t2u3v4w5t;d30;New Orleans;2700.00;USD;2025-12-12;Environment;Green Spaces;99ad4235-fed2-4c35-86e0-0daadd9a8373
+v1w2u5t7-4w8v-3w2v-7u8w-1w2u3v4w5x6u;d31;Memphis;2800.00;USD;2025-12-13;Education;Knowledge is Power;d9536982-aa14-45bc-991c-0ca85e924d06
+w2x3v6u8-5x9w-4x3w-8v9x-2x3v4w5x6y7v;d32;Nashville;2900.00;USD;2025-12-13;Health;Wellness Warriors;43367354-f03b-4940-b1ae-1fd8e13babf9
+x3y4w7v9-6y0x-5y4x-9w0y-3y4w5x6y7z8w;d33;Louisville;3000.00;USD;2025-12-13;Environment;Eco-Friendly Future;e64999d1-b453-42bd-a406-2fb48d84ff4e
+y4z5x8w0-7z1y-6z5y-0x1z-4z5x6y7z8a9x;d34;Oklahoma City;3100.00;USD;2025-12-13;Animal Welfare;Animal Care;0afa2b1e-6843-4a26-bb35-aee8a77970c4
+z5a6y9x1-8a2z-7a6z-1y2a-5a6y7z8a9b0y;d35;Buffalo;3200.00;USD;2025-12-13;Arts & Culture;Cultural Celebration;05937e6c-6f3f-4b25-b811-519e6643f638
+a6b7z0y2-9b3a-8b7a-2z3b-6b7z8a9b0c1z;d36;Richmond;3300.00;USD;2025-12-13;Disaster Relief;Urgent Aid;0dca1781-8eb0-46a3-a258-d5cdcbdb8ebe
+b7c8a1z3-0c4b-9c8b-3a4c-7c8a9b0c1d2a;d37;Raleigh;3400.00;USD;2025-12-13;Community Development;Building Bridges;78b14807-cc25-4236-af97-6adf392f61dc
+c8d9b2a4-1d5c-0d9c-4b5d-8d9b0c1d2e3b;d38;Hartford;3500.00;USD;2025-12-13;Education;Learning Together;3f6c7820-4382-412b-8bf2-80581e1b8feb
+d9e0c3b5-2e6d-1e0d-5c6e-9e0c1d2e3f4c;d39;St. Louis;3600.00;USD;2025-12-13;Health;Healthy Communities;6d846f6e-30b9-4c1f-bda1-eb466c581887
+e0f1d4c6-3f7e-2f1e-6d7f-0f1d2e3f4g5d;d40;Pittsburgh;3700.00;USD;2025-12-13;Environment;Sustainable Living;99ad4235-fed2-4c35-86e0-0daadd9a8373
+f1g2e5d7-4g8f-3g2f-7e8g-1g2e3f4g5h6e;d41;Cincinnati;3800.00;USD;2025-12-14;Education;Empowerment Through Education;d9536982-aa14-45bc-991c-0ca85e924d06
+g2h3f6e8-5h9g-4h3g-8f9h-2h3f4g5h6i7f;d42;Sacramento;3900.00;USD;2025-12-14;Health;Health and Wellness;43367354-f03b-4940-b1ae-1fd8e13babf9
+h3i4g7f9-6i0h-5i4h-9g0i-3i4g5h6i7j8g;d43;Salt Lake City;4000.00;USD;2025-12-14;Environment;Green Initiatives;e64999d1-b453-42bd-a406-2fb48d84ff4e
+i4j5h8g0-7j1i-6j5i-0h1j-4j5h6i7j8k9h;d44;Tampa;4100.00;USD;2025-12-14;Animal Welfare;Animal Protection;0afa2b1e-6843-4a26-bb35-aee8a77970c4
+j5k6i9h1-8k2j-7k6j-1i2k-5k6i7j8k9l0i;d45;Jacksonville;4200.00;USD;2025-12-14;Arts & Culture;Artistic Endeavors;05937e6c-6f3f-4b25-b811-519e6643f638
+k6l7j0i2-9l3k-8l7k-2j3l-6l7j8k9l0m1j;d46;Birmingham;4300.00;USD;2025-12-14;Disaster Relief;Emergency Response;0dca1781-8eb0-46a3-a258-d5cdcbdb8ebe
+l7m8k1j3-0m4l-9m8l-3k4m-7m8k9l0m1n2k;d47;Norfolk;4400.00;USD;2025-12-14;Community Development;Community Unity;78b14807-cc25-4236-af97-6adf392f61dc
+m8n9l2k4-1n5m-0n9m-4l5n-8n9l0m1n2o3l;d48;Albany;4500.00;USD;2025-12-14;Education;Educational Growth;3f6c7820-4382-412b-8bf2-80581e1b8feb
+n9o0m3l5-2o6n-1o0n-5m6o-9o0m1n2o3p4m;d49;Providence;4600.00;USD;2025-12-14;Health;Health Awareness;6d846f6e-30b9-4c1f-bda1-eb466c581887
+o0p1n4m6-3p7o-2p1o-6n7p-0p1n2o3p4q5n;d50;Des Moines;4700.00;USD;2025-12-14;Environment;Eco-Friendly Practices;99ad4235-fed2-4c35-86e0-0daadd9a8373
+p1q2o5n7-4q8p-3q2p-7o8q-1q2o3p4q5r6o;d51;Little Rock;4800.00;USD;2025-12-15;Education;Learning Opportunities;d9536982-aa14-45bc-991c-0ca85e924d06
+q2r3p6o8-5r9q-4r3q-8p9r-2r3p4q5r6s7p;d52;Augusta;4900.00;USD;2025-12-15;Health;Health Initiatives;43367354-f03b-4940-b1ae-1fd8e13babf9
+r3s4q7p9-6s0r-5s4r-9q0s-3s4q5r6s7t8q;d53;Madison;5000.00;USD;2025-12-15;Environment;Environmental Conservation;e64999d1-b453-42bd-a406-2fb48d84ff4e
+s4t5r8q0-7t1s-6t5s-0r1t-4t5r6s7t8u9r;d54;Montgomery;5100.00;USD;2025-12-15;Animal Welfare;Animal Advocacy;0afa2b1e-6843-4a26-bb35-aee8a77970c4
+t5u6s9r1-8u2t-7u6t-1s2u-5u6s7t8u9v0s;d55;Cheyenne;5200.00;USD;2025-12-15;Arts & Culture;Cultural Heritage;05937e6c-6f3f-4b25-b811-519e6643f638
+u6v7t0s2-9v3u-8v7u-2t3v-6v7t8u9v0w1t;d56;Bismarck;5300.00;USD;2025-12-15;Disaster Relief;Disaster Preparedness;0dca1781-8eb0-46a3-a258-d5cdcbdb8ebe
+v7w8u1t3-0w4v-9w8v-3u4w-7w8u9v0w1x2u;d57;Pierre;5400.00;USD;2025-12-15;Community Development;Community Empowerment;78b14807-cc25-4236-af97-6adf392f61dc
+w8x9v2u4-1x5w-0x9w-4v5x-8x9v0w1x2y3v;d58;Helena;5500.00;USD;2025-12-15;Education;Educational Access;3f6c7820-4382-412b-8bf2-80581e1b8feb
+x9y0w3v5-2y6x-1y0x-5w6y-9y0w1x2y3z4w;d59;Boise;5600.00;USD;2025-12-15;Health;Health Promotion;6d846f6e-30b9-4c1f-bda1-eb466c581887
+y0z1x4w6-3z7y-2z1y-6x7z-0z1x2y3z4a5x;d60;Olympia;5700.00;USD;2025-12-15;Environment;Environmental Awareness;99ad4235-fed2-4c35-86e0-0daadd9a8373
+z1a2y5x7-4a8z-3a2z-7y8a-1a2y3z4a5b6y;d61;Carson City;5800.00;USD;2025-12-16;Education;Education for All;d9536982-aa14-45bc-991c-0ca85e924d06
+a2b3z6y8-5b9a-4b3a-8z9b-2b3z4a5b6c7z;d62;Frankfort;5900.00;USD;2025-12-16;Health;Health and Safety;43367354-f03b-4940-b1ae-1fd8e13babf9
+b3c4a7z9-6c0b-5c4b-9a0c-3c4a5b6c7d8a;d63;Harrisburg;6000.00;USD;2025-12-16;Environment;Eco-Friendly Solutions;e64999d1-b453-42bd-a406-2fb48d84ff4e
+c4d5b8a0-7d1c-6d5c-0b1d-4d5b6c7d8e9b;d64;Trenton;6100.00;USD;2025-12-16;Animal Welfare;Animal Rights;0afa2b1e-6843-4a26-bb35-aee8a77970c4
+d5e6c9b1-8e2d-7e6d-1c2e-5e6c7d8e9f0c;d65;Concord;6200.00;USD;2025-12-16;Arts & Culture;Cultural Exchange;05937e6c-6f3f-4b25-b811-519e6643f638
+e6f7d0c2-9f3e-8f7e-2d3f-6f7d8e9f0g1d;d66;Montpelier;6300.00;USD;2025-12-16;Disaster Relief;Disaster Recovery;0dca1781-8eb0-46a3-a258-d5cdcbdb8ebe
+f7g8e1d3-0g4f-9g8f-3e4g-7g8e9f0g1h2e;d67;Dover;6400.00;USD;2025-12-16;Community Development;Community Growth;78b14807-cc25-4236-af97-6adf392f61dc
+g8h9f2e4-1h5g-0h9g-4f5h-8h9f0g1h2i3f;d68;Charleston;6500.00;USD;2025-12-16;Education;Educational Support;3f6c7820-4382-412b-8bf2-80581e1b8feb
+h9i0g3f5-2i6h-1i0h-5g6i-9i0g1h2i3j4g;d69;Santa Fe;6600.00;USD;2025-12-16;Health;Health Education;6d846f6e-30b9-4c1f-bda1-eb466c581887
+i0j1h4g6-3j7i-2j1i-6h7j-0j1h2i3j4k5h;d70;Juneau;6700.00;USD;2025-12-16;Environment;Environmental Protection;99ad4235-fed2-4c35-86e0-0daadd9a8373
+j1k2i5h7-4k8j-3k2j-7i8k-1k2i3j4k5l6i;d71;Honolulu;6800.00;USD;2025-12-17;Education;Education Initiatives;d9536982-aa14-45bc-991c-0ca85e924d06
+k2l3j6i8-5l9k-4l3k-8j9l-2l3j4k5l6m7j;d72;Anchorage;6900.00;USD;2025-12-17;Health;Health Programs;43367354-f03b-4940-b1ae-1fd8e13babf9
+l3m4k7j9-6m0l-5m4l-9k0m-3m4k5l6m7n8k;d73;Phoenix;7000.00;USD;2025-12-17;Environment;Eco-Friendly Initiatives;e64999d1-b453-42bd-a406-2fb48d84ff4e
+m4n5l8k0-7n1m-6n5m-0l1n-4n5l6m7n8o9l;d74;Las Vegas;7100.00;USD;2025-12-17;Animal Welfare;Animal Rescue;0afa2b1e-6843-4a26-bb35-aee8a77970c4
+n5o6m9l1-8o2n-7o6n-1m2o-5o6m7n8o9p0m;d75;Salt Lake City;7200.00;USD;2025-12-17;Arts & Culture;Cultural Events;05937e6c-6f3f-4b25-b811-519e6643f638
+o6p7n0m2-9p3o-8p7o-2n3p-6p7n8o9p0q1n;d76;Denver;7300.00;USD;2025-12-17;Disaster Relief;Disaster Assistance;0dca1781-8eb0-46a3-a258-d5cdcbdb8ebe
+p7q8o1n3-0q4p-9q8p-3o4q-7q8o9p0q1r2o;d77;Albuquerque;7400.00;USD;2025-12-17;Community Development;Community Building;78b14807-cc25-4236-af97-6adf392f61dc
+q8r9p2o4-1r5q-0r9q-4p5r-8r9p0q1r2s3p;d78;Tucson;7500.00;USD;2025-12-17;Education;Educational Programs;3f6c7820-4382-412b-8bf2-80581e1b8feb
+r9s0q3p5-2s6r-1s0r-5q6s-9s0q1r2s3t4q;d79;El Paso;7600.00;USD;2025-12-17;Health;Health Services;6d846f6e-30b9-4c1f-bda1-eb466c581887
+s0t1r4q6-3t7s-2t1s-6r7t-0t1r2s3t4u5r;d80;San Antonio;7700.00;USD;2025-12-17;Environment;Environmental Projects;99ad4235-fed2-4c35-86e0-0daadd9a8373
